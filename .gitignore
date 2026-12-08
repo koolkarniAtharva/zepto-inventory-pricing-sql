@@ -1,0 +1,15 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# SQL tools & editors
+.psql_history
+.dbeaver/
+.idea/
+.vscode/
+
+# Logs & temporary files
+*.log
+*.tmp
